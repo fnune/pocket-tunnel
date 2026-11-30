@@ -6,7 +6,7 @@ Tested on the TrimUI Brick. The pak is marked experimental until other devices a
 
 ## Install
 
-Install Pocket Tunnel from the Pak Store, or download `Pocket.Tunnel.pak.zip` from the [latest release](https://github.com/fnune/pocket-tunnel/releases/latest) and extract it into `Tools/<platform>/Pocket Tunnel.pak/` on the SD card, such as `Tools/tg5040/Pocket Tunnel.pak/` for the Brick.
+Install Pocket Tunnel from the [NextUI Pak Store](https://github.com/LoveRetro/nextui-pak-store). It is experimental for now, so turn on Experimental Paks in the store's settings first, and look for it under Experimental. The setting lasts only until the store closes. To install it by hand, download `Pocket.Tunnel.pak.zip` from the [latest release](https://github.com/fnune/pocket-tunnel/releases/latest) and extract it into `Tools/<platform>/Pocket Tunnel.pak/` on the SD card, such as `Tools/tg5040/Pocket Tunnel.pak/` for the Brick.
 
 ## Set up
 
