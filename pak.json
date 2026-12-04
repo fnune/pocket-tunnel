@@ -11,5 +11,8 @@
     "tg5050",
     "h700"
   ],
-  "experimental": true
+  "experimental": true,
+  "changelog": {
+    "v0.1.0": "### Features\n\n- Add Pocket Tunnel, a NextUI pak for a VPN tunnel with wireguard-go\n\n### Bug fixes\n\n- *(menu)* Let messages close, and show when the device is offline"
+  }
 }

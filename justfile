@@ -83,8 +83,13 @@ release-create version:
     jq --indent 2 '.version = "v{{ version }}"' pak.json > pak.json.tmp
     mv pak.json.tmp pak.json
     git-cliff --tag "v{{ version }}" --unreleased --prepend CHANGELOG.md
+    just pak-changelog
     jj commit -m "chore(release): release v{{ version }}"
     jj bookmark set main -r @-
     jj git push --bookmark main
     git tag "v{{ version }}" "$(jj log --no-graph -r main -T commit_id)"
     git push origin "v{{ version }}"
+
+pak-changelog:
+    jq --indent 2 --rawfile log CHANGELOG.md '.changelog = ($log | ltrimstr("## [") | split("\n## [") | map(index("\n") as $eol | {key: "v\(.[:index("]")])", value: (.[$eol:] | gsub("^\\s+|\\s+$"; ""))}) | from_entries)' pak.json > pak.json.tmp
+    mv pak.json.tmp pak.json
